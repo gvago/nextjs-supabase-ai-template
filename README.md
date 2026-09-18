@@ -11,7 +11,7 @@ A production-ready template for building full-stack web applications with Next.j
 ```bash
 # Clone the repository
 git clone <your-repo-url>
-cd nextjs-firebase-ai-coding-template
+cd nextjs-supabase-ai-template
 
 # 🪄 One command does everything:
 npm run setup
